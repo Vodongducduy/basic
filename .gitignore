@@ -1,0 +1,11 @@
+# Ignore everything by default
+/*
+
+# Except the src directory
+!/src/
+
+# And the pom.xml file (essential for Maven projects)
+!/pom.xml
+
+# And the .gitignore itself
+!.gitignore
